@@ -14,7 +14,12 @@
 * https://wireframe.cc/24Js4L - uvodni straka user
 * https://wireframe.cc/g0N6eU - uvodni stranka sparvce
 
+* https://wireframe.cc/u4dlxF - vyhledat kavarnu user
+* https://wireframe.cc/AMeuOh - vyhledat kavarnu spravce
+
 * https://wireframe.cc/kVa85A - detail kavarny user
+* https://wireframe.cc/zKfrTo - zanechat vzkaz (po kliknutí na pridat vzkaz) = v ramci vzkazu nebudou zadne kontroly prazdny vzkaz (length = 0) se prostě nepřidá
+
 * https://wireframe.cc/7tRoTf - pridat kavarnu - spravce
 * https://wireframe.cc/l73LWO - upravit kavarnu - spravce
 
@@ -31,6 +36,9 @@
 * https://wireframe.cc/EMfzbV - registrace error email
 * https://wireframe.cc/qPFCEM - registrace error nevyplnene pole
 * https://wireframe.cc/25S3S8 - registrace error hesla se neshoduji
+
+* https://wireframe.cc/4ohJpB - vyhledat kavarnu error - user
+* https://wireframe.cc/hckqF6 - vyhledat kavarnu error - spravce
 
 ## Use case diagram
 ![](https://scontent-cdg2-1.xx.fbcdn.net/v/t34.0-12/24205142_1598917613487924_851730750_n.png?oh=0605200ced23f098bb236ce30549601d&oe=5A20C06B)
