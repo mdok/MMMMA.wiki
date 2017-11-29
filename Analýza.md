@@ -23,7 +23,7 @@
 * https://wireframe.cc/7tRoTf - pridat kavarnu - spravce
 * https://wireframe.cc/l73LWO - upravit kavarnu - spravce
 
-* https://wireframe.cc/bRG9Qv - pridat spravce (zalozka sprava)
+* https://wireframe.cc/bRG9Qv - pridat spravce (zalozka sprava) = po pridani spravcovsky prav user zmizi z listu useru a je pridan do listu spravcu
 
 ### Alternativní scénář:
 * https://wireframe.cc/nU6LnF - pridat error nazev
