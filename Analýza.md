@@ -25,6 +25,8 @@
 * https://wireframe.cc/EMfzbV - registrace error email
 * https://wireframe.cc/qPFCEM - registrace error nevyplnene pole
 
+## Use case diagram
+![](https://scontent-cdg2-1.xx.fbcdn.net/v/t34.0-12/24205142_1598917613487924_851730750_n.png?oh=0605200ced23f098bb236ce30549601d&oe=5A20C06B)
 
 
 
