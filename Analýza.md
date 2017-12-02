@@ -43,5 +43,8 @@
 ## Use case diagram
 ![](https://scontent-cdg2-1.xx.fbcdn.net/v/t34.0-12/24205142_1598917613487924_851730750_n.png?oh=0605200ced23f098bb236ce30549601d&oe=5A20C06B)
 
+## Popis jednotlivých usecasů
+[Odkaz na Google dokumenty](https://docs.google.com/document/d/10tmI2hMPRem3-bSdlw9XnQGzfXGKZVu6q0bA9Ugb66g/edit#heading=h.y1fiwvck3k9t)
+
 
 
