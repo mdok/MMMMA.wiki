@@ -41,7 +41,7 @@
 * https://wireframe.cc/hckqF6 - Vyhledat kavárnu error - hlavní stránka správce
 
 ## Use case diagram
-*https://docs.google.com/document/d/1o49vU_mOOa1kFSszUFfAVdzZFdt-6iXolZk7-VNzZa8/edit
+https://docs.google.com/document/d/1o49vU_mOOa1kFSszUFfAVdzZFdt-6iXolZk7-VNzZa8/edit
 Link na UseCase
 
 ## Popis jednotlivých usecasů
