@@ -2,7 +2,7 @@
 * use case diagram
 * popis jednotlivých usecasů včetně alternativních scénářů
 * class diagram (rozdělení tříd UI a tříd logiky do balíčků, atributy, metody)
-* procesní mapa EPC
+* procesní diagram EPC
 * wire frames návrhy obrazovek
 
 ## Neustale aktualizovane wireframes :D ☕️ 
@@ -54,7 +54,7 @@ Jednoduchý diagram návaznosti procesů
 
 ![Jednoduchý deagram návaznost procesů](https://lh6.googleusercontent.com/vJeN-53ye_7obJrZ0rrQf0114ex81RHl6R-uDh6f7xIVHZgT-ZqnoNEMe053XPi5UGy52zdSV2PS1vRP07UA=w1366-h637)
 
-Podrobné EPC
+Podrobné EPC - [odkaz](https://drive.google.com/file/d/1iPlsNIeIsGyqcB8gAy3Qp1sHGYEvwsXP/view)
 
 ![EPC](https://lh5.googleusercontent.com/vzpy2VSIZOZIBGxoedOIPKdN29sitSP-QFupljwj6kKbv_ZpJgh50xMSCVglKLXvN4P8FVtlZupYkssSUgvI=w1366-h637-rw)
 
