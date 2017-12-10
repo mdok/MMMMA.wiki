@@ -1,1 +1,0 @@
-Editovatelná verze: https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing
