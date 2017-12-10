@@ -50,7 +50,7 @@
 
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
-Jednoduchý diagram návaznosti procesů
+Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/file/d/1ExdjcR7UVmnGQlhJnHjaUMGPPVHPceZz/view?usp=sharing)
 
 ![Jednoduchý deagram návaznost procesů](https://lh6.googleusercontent.com/vJeN-53ye_7obJrZ0rrQf0114ex81RHl6R-uDh6f7xIVHZgT-ZqnoNEMe053XPi5UGy52zdSV2PS1vRP07UA=w1366-h637)
 
