@@ -47,7 +47,19 @@
 [Odkaz na Google dokument](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
 
 ## EPC
+
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
+
+Jednoduchý diagram návaznosti procesů
+
+![Jednoduchý deagram návaznost procesů](https://lh6.googleusercontent.com/vJeN-53ye_7obJrZ0rrQf0114ex81RHl6R-uDh6f7xIVHZgT-ZqnoNEMe053XPi5UGy52zdSV2PS1vRP07UA=w1366-h637)
+
+Podrobné EPC
+
+![EPC](https://lh5.googleusercontent.com/vzpy2VSIZOZIBGxoedOIPKdN29sitSP-QFupljwj6kKbv_ZpJgh50xMSCVglKLXvN4P8FVtlZupYkssSUgvI=w1366-h637-rw)
+
+
+
 
 
 
