@@ -47,8 +47,7 @@
 [Odkaz na Google dokument](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
 
 ## EPC
-[Odkaz na editovatelnou verzi]
-(https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
+[Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
 
 
