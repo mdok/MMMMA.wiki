@@ -48,7 +48,7 @@
 
 ## EPC
 [Odkaz na editovatelnou verzi]
-https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing
+(https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
 
 
