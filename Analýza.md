@@ -71,13 +71,13 @@ Správce může v rámci systému provádět totéž co uživatel a navíc můž
 
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
-Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/file/d/1ExdjcR7UVmnGQlhJnHjaUMGPPVHPceZz/view?usp=sharing)
+Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/file/d/1S50eQMGgTdEX00_qjS4wBnBem9rpOvd5/view?usp=sharing)
 
-![Jednoduchý deagram návaznost procesů](https://lh6.googleusercontent.com/vJeN-53ye_7obJrZ0rrQf0114ex81RHl6R-uDh6f7xIVHZgT-ZqnoNEMe053XPi5UGy52zdSV2PS1vRP07UA=w1366-h637)
+![Jednoduchý deagram návaznost procesů](https://lh5.googleusercontent.com/fX0fJ829BU3faBZsOt57fR27oNGc5aDDCjXHmuMvG9seiDx4KLM9EBU8bqUKY24MgHecVMcDMLfIjLo70cw5=w1366-h588-rw)
 
-Podrobné EPC - [odkaz](https://drive.google.com/file/d/1iPlsNIeIsGyqcB8gAy3Qp1sHGYEvwsXP/view)
+Podrobné EPC - [odkaz](https://drive.google.com/file/d/1Kmh1WRyWXpSwE7PBaSGyWkYG2T_4U8ls/view?usp=sharing)
 
-![EPC](https://lh5.googleusercontent.com/vzpy2VSIZOZIBGxoedOIPKdN29sitSP-QFupljwj6kKbv_ZpJgh50xMSCVglKLXvN4P8FVtlZupYkssSUgvI=w1366-h637-rw)
+![EPC](https://lh4.googleusercontent.com/AstMUhEIGmDve0zy9A1dSB21IeXFyN2l8q1IkjrdepWezbXWYp6r1QhFoixHV1i0NB99LUjJaoRtgd5hFyTs=w1366-h588-rw)
 
 ## Konvence
 ### Pojmenování
