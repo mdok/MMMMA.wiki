@@ -75,9 +75,9 @@ Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/open
 
 ![Jednoduchý deagram návaznost procesů](https://lh5.googleusercontent.com/Z0tXkAmWz7fWIgb62Hy2XLpBSc6yZ9J0f1DuMeNXF3y6AUKUzRsZzJqM1idp2kP8YNIUKy2znvbPeMMdMSoe=w1366-h588-rw)
 
-Podrobné EPC - [odkaz](https://drive.google.com/file/d/1Kmh1WRyWXpSwE7PBaSGyWkYG2T_4U8ls/view?usp=sharing)
+Podrobné EPC - [odkaz](https://drive.google.com/open?id=1_UmDN1G967o_qGD1tfvZrsXw_wBJFb8w)
 
-![EPC](https://lh4.googleusercontent.com/AstMUhEIGmDve0zy9A1dSB21IeXFyN2l8q1IkjrdepWezbXWYp6r1QhFoixHV1i0NB99LUjJaoRtgd5hFyTs=w1366-h588-rw)
+![EPC](https://lh4.googleusercontent.com/kipz0tx971Ktt2AhW70710men1JVPzmRxwahI9NHqy7dEKkAl7CALkHzODKVwu2D9a8miHDVdQD0yf88EKPl=w1366-h588-rw)
 
 ## Konvence
 ### Pojmenování
