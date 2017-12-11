@@ -83,7 +83,7 @@ V rámci programu jsou využívány následující jmenné konvence:
 * jména tříd s velkým počátečním písmenem
 * jména interface s Velkým počátečním písmenem
 * názvy metod s malým počátečním písmenem (název, složenýNázev) - velbloudí notace
-* jména atributů s malým písmenem
+* jména atributů s malým počátečním písmenem 
 ### Balíčky
 * Logika - Uzivatel, Správce, Kavarna
 * Main - Main, Prihlasit, Odhlasit, Registrace
