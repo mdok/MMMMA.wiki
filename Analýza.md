@@ -4,23 +4,23 @@
 
 ### Uživatel
 Uživatel může v rámci systému provádět následující:
-* Zobrazit úvodní stránku (wire:)
+* Zobrazit úvodní stránku (wire: https://wireframe.cc/r7hXnU)
 
-* Registrovat se (wire:)
-* Přihlásit se (wire:)
-* Odhlásit se
+* Registrovat se (wire: https://wireframe.cc/b0pEOJ)
+* Přihlásit se (wire: https://wireframe.cc/qVyhJm)
+* Odhlásit se (návrat na wire: https://wireframe.cc/r7hXnU)
 
-* Zobrazit hlavní stránku (wire:)
-* Vyhledat kavárnu (:wire)
-* Zobrazit detail kavárny (:wire)
-* Hodnotit kavárnu (wire:)
-* Přidat vzkaz ke kavárně (wire:)
+* Zobrazit hlavní stránku (wire: https://wireframe.cc/24Js4L)
+* Vyhledat kavárnu (wire: https://wireframe.cc/u4dlxF)
+* Zobrazit detail kavárny (wire: https://wireframe.cc/kVa85A)
+* Hodnotit kavárnu (viz. wire: https://wireframe.cc/kVa85A)
+* Přidat vzkaz ke kavárně (wire: https://wireframe.cc/zKfrTo)
 
 ### Správce
 Správce může v rámci systému provádět totéž co uživatel a navíc může:
-* Přidat/odebrat uživateli správcovská práva (wire:)
-* Přidat kavárnu (wire:)
-* Upravit kavárnu (wire:)
+* Přidat/odebrat uživateli správcovská práva (wire: https://wireframe.cc/bRG9Qv)
+* Přidat kavárnu (wire: https://wireframe.cc/7tRoTf )
+* Upravit kavárnu (wire: https://wireframe.cc/l73LWO)
 
 
 ## Wireframes 🖼 
@@ -37,7 +37,7 @@ Správce může v rámci systému provádět totéž co uživatel a navíc můž
 * https://wireframe.cc/AMeuOh - Vyhledat kavárnu (správce)
 
 * https://wireframe.cc/kVa85A - Zobrazení detailu kavárny (uživatel a správce)
-* https://wireframe.cc/zKfrTo - zanechat vzkaz (po kliknutí na přidat vzkaz) = v rámci vzkazu nebudou žádné kontroly, prázdný vzkaz (length = 0) se prostě nepřidá
+* https://wireframe.cc/zKfrTo - zanechat vzkaz 
 
 * https://wireframe.cc/7tRoTf - Přidat kavárnu (správce)
 * https://wireframe.cc/l73LWO - Upravit kavárnu (správce)
