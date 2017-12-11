@@ -66,7 +66,7 @@ Správce může v rámci systému provádět totéž co uživatel a navíc můž
 [Popis jednotlivých usecasů](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
 
 ## Class diagram
-[Odkaz] https://drive.google.com/file/d/18f4BMwZyeb89Wt04cCVLHMirIXFbbO7W/view
+[Odkaz](https://drive.google.com/file/d/18f4BMwZyeb89Wt04cCVLHMirIXFbbO7W/view)
 ## EPC 📃 
 
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
