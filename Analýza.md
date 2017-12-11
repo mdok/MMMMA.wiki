@@ -63,7 +63,7 @@ Správce může v rámci systému provádět totéž co uživatel a navíc můž
 [Use case diagram](https://docs.google.com/document/d/1o49vU_mOOa1kFSszUFfAVdzZFdt-6iXolZk7-VNzZa8/edit?usp=sharing)
 
 ## Popis jednotlivých usecasů 📄 
-[Odkaz na Google dokument](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
+[Popis jednotlivých usecasů](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
 
 ## Class diagram
 
