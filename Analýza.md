@@ -1,11 +1,30 @@
-## Zpracovat
-* use case diagram
-* popis jednotlivých usecasů včetně alternativních scénářů
-* class diagram (rozdělení tříd UI a tříd logiky do balíčků, atributy, metody)
-* procesní diagram EPC
-* wire frames návrhy obrazovek
+# Káva ☕️ 
 
-## Neustale aktualizovane wireframes :D ☕️ 
+## Popis rolí 👤 
+
+### Uživatel
+Uživatel může v rámci systému provádět následující:
+* Zobrazit úvodní stránku (wire:)
+
+* Registrovat se (wire:)
+* Přihlásit se (wire:)
+* Odhlásit se
+
+* Zobrazit hlavní stránku (wire:)
+* Vyhledat kavárnu (:wire)
+* Zobrazit detail kavárny (:wire)
+* Hodnotit kavárnu (wire:)
+* Přidat vzkaz ke kavárně (wire:)
+
+### Správce
+Správce může v rámci systému provádět totéž co uživatel a navíc může:
+* Přidat/odebrat uživateli správcovská práva (wire:)
+* Přidat kavárnu (wire:)
+* Upravit kavárnu (wire:)
+
+
+## Wireframes 🖼 
+
 ### Základní scénář:
 * https://wireframe.cc/r7hXnU - Vstupní stránka do systému (všichni nepřihlášení aktéři)
 * https://wireframe.cc/b0pEOJ - Stránka registrace
@@ -40,13 +59,13 @@
 * https://wireframe.cc/4ohJpB - Vyhledat kavárnu error - hlavní stránka uživatele
 * https://wireframe.cc/hckqF6 - Vyhledat kavárnu error - hlavní stránka správce
 
-## Use case diagram
+## Use case diagram 🖌 
 [Link na UseCase](https://docs.google.com/document/d/1o49vU_mOOa1kFSszUFfAVdzZFdt-6iXolZk7-VNzZa8/edit)
 
-## Popis jednotlivých usecasů
+## Popis jednotlivých usecasů 📄 
 [Odkaz na Google dokument](https://docs.google.com/document/d/1vDLytnMFQjHMOcl6dCExJFNgVhNczHDPrBsXFh8ji44/edit#heading=h.1zixa9atji2z)
 
-## EPC
+## EPC 📃 
 
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
@@ -58,6 +77,25 @@ Podrobné EPC - [odkaz](https://drive.google.com/file/d/1iPlsNIeIsGyqcB8gAy3Qp1s
 
 ![EPC](https://lh5.googleusercontent.com/vzpy2VSIZOZIBGxoedOIPKdN29sitSP-QFupljwj6kKbv_ZpJgh50xMSCVglKLXvN4P8FVtlZupYkssSUgvI=w1366-h637-rw)
 
+## Konvence
+### Pojmenování
+V rámci programu jsou využívány následující jmenné konvence:
+* jména tříd s velkým počátečním písmenem
+* jména interface s Velkým počátečním písmenem
+* názvy metod s malým počátečním písmenem (název, složenýNázev) - velbloudí notace
+* jména atributů s malým písmenem
+### Balíčky
+* Logika - Uzivatel, Správce, Kavarna
+* Main - Main, Prihlasit, Odhlasit, Registrace
+* UI - ListUzivatelu, ListSpravcu, ListKavaren, ListVzkazu, HlavniUzivatel, HlavniSpravce, DetailKavarna, PridatKavarna, UpravitKavarna, SpravaSpravce
+* Utils - Subject, Observer
+
+### Třídy
+* Uzivatel - id, jmeno, heslo, email, jeSpravce, jePrihlasen, prihlasit(), odhlasit(), registrovat(), vyhledatKavarnu(), getId(), getJmeno(), getHeslo(), getEmail(), getJeSpravce(), getJePrhlasen(), setJmeno(), setHeslo(), setEmail(), setJeSpravce()
+* Spravce - stejné jako uživatel a navíc: pridatSpravce(), odebratSpravce(), pridatKavarnu(), upravitKavarnu()
+* Kavarna - id, nazev, adresa, popis, kavaNabidka, chutnalo, nechutnalo, vzkazy, getId(), getNazev(), getAdresa(), getPopis(), getKavaNabidka(), getChutnalo(), getNechutnalo(), getVzkazy(), setNazev(), setAdresa(), setPopis(), SetKavaNabidka(), hodnotitChutnalo(), hodnotitNechutnalo(), pridatVzkaz()
+
+...
 
 
 
