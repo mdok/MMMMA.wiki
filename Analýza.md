@@ -71,9 +71,9 @@ Správce může v rámci systému provádět totéž co uživatel a navíc můž
 
 [Odkaz na editovatelnou verzi](https://drive.google.com/file/d/1Qycr1KWw7aquElrkFv60qd1Ajv5fM2gi/view?usp=sharing)
 
-Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/file/d/1S50eQMGgTdEX00_qjS4wBnBem9rpOvd5/view?usp=sharing)
+Jednoduchý diagram návaznosti procesů - [odkaz](https://drive.google.com/open?id=1lfrVRnIFcMFFCyDwtD8fJmBhUFu3qyZO)
 
-![Jednoduchý deagram návaznost procesů](https://lh5.googleusercontent.com/fX0fJ829BU3faBZsOt57fR27oNGc5aDDCjXHmuMvG9seiDx4KLM9EBU8bqUKY24MgHecVMcDMLfIjLo70cw5=w1366-h588-rw)
+![Jednoduchý deagram návaznost procesů](https://lh5.googleusercontent.com/Z0tXkAmWz7fWIgb62Hy2XLpBSc6yZ9J0f1DuMeNXF3y6AUKUzRsZzJqM1idp2kP8YNIUKy2znvbPeMMdMSoe=w1366-h588-rw)
 
 Podrobné EPC - [odkaz](https://drive.google.com/file/d/1Kmh1WRyWXpSwE7PBaSGyWkYG2T_4U8ls/view?usp=sharing)
 
