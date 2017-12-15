@@ -1,1 +1,1 @@
-Prezentace návrhu - MMMMA/kava_MMMMA.pdf
+Prezentace návrhu - https://github.com/mdok/MMMMA/blob/master/kava_MMMMA.pdf
