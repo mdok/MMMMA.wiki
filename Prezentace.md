@@ -1,1 +1,1 @@
-[Odkaz na prezentaci návrhu](MMMMA/kava_MMMMA.pdf)
+Prezentace návrhu - MMMMA/kava_MMMMA.pdf
